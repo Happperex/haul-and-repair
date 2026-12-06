@@ -878,3 +878,7 @@ a:focus {
   color: inherit;
 }
 /*# sourceMappingURL=style.css.map */
+/* login / dashboard pages */
+.contact_section .form_container .alert { border-radius: 0; margin-bottom: 15px; }
+.contact_section .form_container h5 { margin-bottom: 15px; }
+.contact_section .form_container .table th, .contact_section .form_container .table td { word-break: break-word; }
